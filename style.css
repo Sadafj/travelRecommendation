@@ -220,31 +220,30 @@ nav{
     display: flex;
     flex-direction: column;
     width: 100%;
-    height:auto;
+    height: auto;
     padding: 4rem 5rem;
-    background: linear-gradient(to right, rgb(5, 103, 107), rgba(5, 104, 107, 0.632),rgba(5, 104, 107, 0.332) ,#ffffff00);
+    background: linear-gradient(to right, rgb(5, 103, 107), rgba(5, 104, 107, 0.632), rgba(5, 104, 107, 0.332), #ffffff00);
 }
 
 .aboutusheader{
     font-size: 5rem;
     font-family: "Poppins", sans-serif;
-    font-weight: 700;
-    font-style: normal;
-    color: #fff;
     font-weight: bolder;
     line-height: 5rem;
+    color: #fff;
+    margin-bottom: 2rem;
 }
 
 .aboutustxt{
     background-color: rgba(0, 0, 0, 0.288);
-    padding: 1rem 1rem;
-    width: 40rem;
+    padding: 2rem;
+    width: 100%; /* full width */
     height: auto;
     border-radius: 10px;
-    margin-top: 2rem;
     color: #fff;
     font-size: 1.2rem;
 }
+
 
 #Contactus {
   width: 100%;
@@ -431,3 +430,4 @@ form {
 .notfound{
     color: #fff;
 }
+
